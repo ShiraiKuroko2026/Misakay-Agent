@@ -10,7 +10,7 @@ Misakay Agent 是 [Misakay Lite](https://github.com/ShiraiKuroko2026/Misakay-Lit
 2. 在目标机器安装 `curl` 和 `ca-certificates`，将脚本保存为权限 `0600` 的本地文件，再运行 `sudo sh ./install-misakay-agent.sh`。脚本包含入组密钥，不要公开。
 3. 回到管理台确认节点已入组、在线且已应用配置。不需要手填节点 IP。
 
-安装脚本通过控制端的 **Agent HTTPS 入口**下载并注册，不使用 Web 管理台地址，且不会修改防火墙。入口节点需放行规则所用的 TCP 或 UDP 端口；中继或出口节点应允许上一跳访问 `9443/tcp`。
+新版安装脚本从 [GitHub Releases](https://github.com/ShiraiKuroko2026/Misakay-Agent/releases) 下载当前架构的二进制并校验 SHA-256，再通过控制端的 **Agent HTTPS 入口**注册。脚本不会修改防火墙；入口节点需放行规则所用的 TCP 或 UDP 端口，中继或出口节点应允许上一跳访问 `9443/tcp`。
 
 ## 常用命令
 
